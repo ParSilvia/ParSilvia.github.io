@@ -1,6 +1,6 @@
 # ParSilvia.github.io
 
-##N EKO JAVA: Aprende Java fácil y rápido mediante Quizzes
+## NEKO JAVA: Aprende Java fácil y rápido mediante Quizzes
 
 ## Integrantes:
 
