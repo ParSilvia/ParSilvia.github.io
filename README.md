@@ -4,9 +4,11 @@
 
 ## Integrantes:
 
-Silvia Verónica Moreno Paredes
-Santiago López Hernández
-Yaretzi Camila Prado Martínez
+-Silvia Verónica Moreno Paredes
+
+-Santiago López Hernández
+
+-Yaretzi Camila Prado Martínez
 
 ## Idea del proyecto:
 
